@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "baseVersionCode": 15,
+  "minSupportedBaseVersionCode": 1,
+  "versionName": "1.0.15",
+  "publishedAt": "2026-12-22T08:06:37Z",
+  "changelog": "• Сохранение выбранного сервера и настроек приложения после обновлений и перезапусков\n• Повышена точность автоматической диагностики сбоев VPN: разделены ошибки рукопожатия VPN и таймауты конечных серверов\n• Зафиксирована вертикальная ориентация интерфейса для всех экранов приложения",
+  "apks": {
+    "arm64-v8a": {
+      "versionCode": 152,
+      "bytes": 43755789,
+      "sha256": "c5e611408d8676fd5cd958e10d381aa3c06f578f2c632f65fa2637cc6c6a8534",
+      "url": "https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-arm64-v8a-release.apk"
+    },
+    "armeabi-v7a": {
+      "versionCode": 151,
+      "bytes": 43032449,
+      "sha256": "dab56aa089b9a70e7f5c29d10bfa05be741a3e37de972ff968eb8b50d876d8c1",
+      "url": "https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-armeabi-v7a-release.apk"
+    },
+    "x86_64": {
+      "versionCode": 153,
+      "bytes": 46103815,
+      "sha256": "fb10f45807caeb89b395b977503273e8d9c5cfdf7e039e4c6ac9a27d52c79ce2",
+      "url": "https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-x86_64-release.apk"
+    },
+    "universal": {
+      "versionCode": 150,
+      "bytes": 113245773,
+      "sha256": "422ee7378f645a8f3974af46f40e2a02df23524312a23c69c4cbc666b2f63934",
+      "url": "https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-universal-release.apk"
+    }
+  }
+}
