@@ -1,0 +1,40 @@
+name: Update Android feed
+on:
+  release:
+    types: [published, released]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Stable Android release tag (android-vX.Y.Z)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency: android-stable-feed
+
+jobs:
+  promote:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (startsWith(github.event.release.tag_name, 'android-v') && !github.event.release.prerelease)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Verify the published APKs and update the feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.event.release.tag_name }}
+        run: |
+          set -euo pipefail
+          python3 scripts/update_android.py "$TAG"
+          git add README.md updates/android/latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Android downloads to $TAG"
+          git push origin HEAD:main

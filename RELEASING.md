@@ -4,7 +4,7 @@ Use one GitHub release per platform and version. Keep application source, signin
 
 | Platform | Tag format | Distribution |
 | --- | --- | --- |
-| Android | `android-vX.Y.Z` | Signed APKs and SHA256SUMS |
+| Android | `android-vX.Y.Z` | Signed APKs, latest.json and SHA256SUMS |
 | Windows | `windows-vX.Y.Z` | x64 ZIP, standalone EXE and their SHA-256 files |
 | Linux | `linux-vX.Y.Z` | Packages by architecture with checksums |
 | iOS | `ios-vX.Y.Z` | Release notes with the official distribution link |
@@ -13,11 +13,17 @@ Use a new version for a changed binary. Use GitHub's prerelease flag for preview
 
 ## Android
 
-Continue publishing signed builds to [the Android feed](https://github.com/losogudok/freeman-vpn-public). Installed clients use its `releases/latest/download/latest.json` URL. Keep that repo Android-only.
+Use the direct APK workflow in the Android project with a new version name and increasing base version code. The workflow derives the platform tag, verifies the signed APKs and publishes them here using a token with Contents write access to this repository. A failed publishing step retains the verified files in a private workflow artifact for seven days.
 
-[Mirror signed Android releases](https://github.com/losogudok/freemanvpn/actions/workflows/mirror-android.yml) checks every six hours and can also run manually on main. It copies missing stable releases from 1.0.15 onward. It matches the version, URL, size and SHA-256 of all four APKs to the original manifest, then publishes them unchanged. Older versions stay in the Android archive. The download index links directly to the feed so updates are available before the next mirror run.
+[Update Android feed](https://github.com/losogudok/freemanvpn/actions/workflows/android-feed.yml) processes stable Android releases. It compares all four ABI entries in the attached manifest with GitHub’s asset URLs, byte counts and SHA-256 digests. It verifies the version codes and commits the manifest and download links together. It rejects downgrades and replacements. To retry, run the workflow on main with the existing Android tag.
 
-If an upload is interrupted, inspect the draft and verify all assets before publishing. The mirror skips published versions and stops on unfinished drafts.
+The direct app checks [updates/android/latest.json](https://raw.githubusercontent.com/losogudok/freemanvpn/main/updates/android/latest.json). GitHub may cache the raw file briefly. Check both this URL and the actual APK links after promotion. Previews never advance this feed.
+
+Android 1.0.16 is the last release for the [original repository](https://github.com/losogudok/freeman-vpn-public). Preserve its latest.json and APKs for older installations. All subsequent releases go here only.
+
+## Desktop indexes
+
+Update the matching `updates/<platform>/latest.json` with the published asset sizes, SHA-256 hashes and versioned URLs when shipping desktop builds. Keep test builds in `preview`. A null channel means no release. These files are download metadata and do not install updates.
 
 ## Windows
 
