@@ -3,22 +3,23 @@
   "platform": "windows",
   "stable": null,
   "preview": {
-    "versionName": "0.1.3",
+    "versionName": "0.1.4",
     "architecture": "x64",
-    "releaseUrl": "https://github.com/losogudok/freemanvpn/releases/tag/windows-v0.1.3",
+    "releaseUrl": "https://github.com/losogudok/freemanvpn/releases/tag/windows-v0.1.4",
     "assets": [
       {
         "name": "FreemanVPN-win-x64.zip",
-        "bytes": 91358948,
-        "sha256": "f1a91c9ba1a3f903b72c8125b79f39f5c4fb68d09cb8df7cb8241d7fb488e336",
-        "url": "https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN-win-x64.zip"
+        "bytes": 91375279,
+        "sha256": "44ce4308cf8b2c86801f69b87c76097499c907f43ba7c860086294ccfeb7ffda",
+        "url": "https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.4/FreemanVPN-win-x64.zip"
       },
       {
         "name": "FreemanVPN.exe",
-        "bytes": 212384060,
-        "sha256": "7eb449424b45120374013369221bbf20b5287467f33593cb2bb6e50a304bb86a",
-        "url": "https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN.exe"
+        "bytes": 212411196,
+        "sha256": "3b1f39e62777ef459eb26987d271ef26888c44db7ae422b9acf9593f5e631ab5",
+        "url": "https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.4/FreemanVPN.exe"
       }
-    ]
+    ],
+    "signature": "MEQCIC/zu96M+fSTU0kQT0h39vlWJ25OzGaZNxPlC12ydmSzAiBLp2T6DGLpGflrBkHYeoDCGSpKFBPvfudTfNa695xTfg=="
   }
 }
