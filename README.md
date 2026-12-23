@@ -6,7 +6,7 @@
 
 | Platform | Download | Notes |
 | --- | --- | --- |
-| Android | [ARM64 APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-arm64-v8a-release.apk) · [Universal APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-universal-release.apk) | Choose ARM64 for most phones or Universal if unsure. [All Android builds](https://github.com/losogudok/freemanvpn/releases?q=android-v) |
+| Android | [ARM64 APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.16/app-direct-arm64-v8a-release.apk) · [Universal APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.16/app-direct-universal-release.apk) | Choose ARM64 for most phones or Universal if unsure. [All Android builds](https://github.com/losogudok/freemanvpn/releases?q=android-v) |
 | Windows 10 and 11 · x64 | [Download ZIP](https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN-win-x64.zip) · [Standalone EXE](https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN.exe) | [0.1.3 prerelease](https://github.com/losogudok/freemanvpn/releases/tag/windows-v0.1.3) · Unsigned test build. Requires administrator access for the VPN adapter. |
 | Linux | No public build yet | |
 | iOS | No public build yet | |
@@ -15,7 +15,7 @@ The Windows ZIP includes the same executable, instructions and third-party licen
 
 ## Скачать
 
-- **Android** — [ARM64 для большинства смартфонов](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-arm64-v8a-release.apk) или [универсальный APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.15/app-direct-universal-release.apk).
+- **Android** — [ARM64 для большинства смартфонов](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.16/app-direct-arm64-v8a-release.apk) или [универсальный APK](https://github.com/losogudok/freemanvpn/releases/download/android-v1.0.16/app-direct-universal-release.apk).
 - **Windows 10 и 11, x64** — [архив с инструкцией](https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN-win-x64.zip) или [отдельный EXE](https://github.com/losogudok/freemanvpn/releases/download/windows-v0.1.3/FreemanVPN.exe). Тестовая версия 0.1.3 без цифровой подписи. Для создания сетевого адаптера нужны права администратора. Перед запуском распакуйте архив.
 - Для Linux и iOS публичных сборок пока нет.
 
